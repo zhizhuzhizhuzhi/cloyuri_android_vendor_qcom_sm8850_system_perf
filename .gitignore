@@ -1,0 +1,4 @@
+/proprietary/
+*.so
+/pudding-misys/*-service
+/myron-cit/citsensorservice

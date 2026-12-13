@@ -1,0 +1,7 @@
+dex_import {
+    name: "QXPerformance",
+    owner: "qcom",
+    jars: [
+        "proprietary/system/framework/QXPerformance.jar",
+    ],
+}

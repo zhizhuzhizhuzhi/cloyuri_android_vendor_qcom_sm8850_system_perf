@@ -1,0 +1,226 @@
+{
+  "proprietary/system/etc/permissions/com.qualcomm.qti.Performance.xml": {
+    "bytes": 392,
+    "sha256": "26b76b36706cd467e607c9459b980771fbb72b3b0998da06bd5511cb88bfaf39"
+  },
+  "proprietary/system/etc/permissions/com.qualcomm.qti.UxPerformance.xml": {
+    "bytes": 401,
+    "sha256": "8d3da5a5920068512e386542dd992adcd4af08941d539e45e367ec160cc63680"
+  },
+  "proprietary/system/framework/QPerformance.jar": {
+    "bytes": 33225,
+    "sha256": "8b9d1ad6345437c2df585b4e4bf9d925398deb306132ee92e41112074ca9743c"
+  },
+  "proprietary/system/framework/QXPerformance.jar": {
+    "bytes": 5071,
+    "sha256": "94994ba97225549c53c31f4c23a5e013394c9827d9f5a6a7f4499a18a3d68ddb"
+  },
+  "proprietary/system/framework/UxPerformance.jar": {
+    "bytes": 14445,
+    "sha256": "7d9d8c0653ce4e0e419ff99ac8657041fb83d75e65f6fcf600494b73744d426c"
+  },
+  "proprietary/system/lib/vendor.qti.MemHal-V1-ndk.so": {
+    "bytes": 31172,
+    "sha256": "eace26e82aefca3153a6e3f3303c0ca33049bff8910f18f5ef711318092c6944"
+  },
+  "proprietary/system/lib/vendor.qti.hardware.perf2-V1-ndk.so": {
+    "bytes": 54260,
+    "sha256": "38ec63766e99b546f454a12bfab1b3e2fec45c73149648f46dad40628b1c40c3"
+  },
+  "proprietary/system/lib64/vendor.qti.MemHal-V1-ndk.so": {
+    "bytes": 44696,
+    "sha256": "f46c539a6fd30f5f78efe897d176a33ad28e66c50ec01e9fe1196d0ba0e316bd"
+  },
+  "proprietary/system/lib64/vendor.qti.hardware.perf2-V1-ndk.so": {
+    "bytes": 81880,
+    "sha256": "1e7e7edcf6ca7e667cc985e6a38a4ecaa2c31f2fcbd7bf9843079089698198c1"
+  },
+  "proprietary/system_ext/app/PowerSaveMode/PowerSaveMode.apk": {
+    "bytes": 29142,
+    "sha256": "200307e88d70215d331d6b4f1959943556b758b89b6dc7ae3680803b20461a18"
+  },
+  "proprietary/system_ext/app/workloadclassifier/workloadclassifier.apk": {
+    "bytes": 577950,
+    "sha256": "23dff2355f5836f723e4c94381ed44c1a32d079ca39f1de2c345d48fa21b6ae3"
+  },
+  "proprietary/system_ext/bin/perfservice": {
+    "bytes": 69272,
+    "sha256": "7b4cea72b93184dd44be359c4c94ceb3c2f3ae1a8e49b7f02e880f3c42fa0541"
+  },
+  "proprietary/system_ext/etc/init/perfservice.rc": {
+    "bytes": 377,
+    "sha256": "ef8fbaebcd0827084623d3589f5af453c1f3c760db59f7bb1529813bf8e06043"
+  },
+  "proprietary/system_ext/etc/perf/scaler_params.pb": {
+    "bytes": 385,
+    "sha256": "387768e728150e91707ee17bd6027ce5907b7f3a78ab511b357877d7ec1142f6"
+  },
+  "proprietary/system_ext/etc/perf/wlc_model.tflite": {
+    "bytes": 66516,
+    "sha256": "cd7774b49ef80f85fea3b336d34f62146759aee4fb29e4f970ea1871b5d263c6"
+  },
+  "proprietary/system_ext/etc/seccomp_policy/perfservice.policy": {
+    "bytes": 1467,
+    "sha256": "2b6612bd1123a47cebf5c66590c6f8388c801c5aa97a07f4aeb8798d394b01d1"
+  },
+  "proprietary/system_ext/lib/libbeluga.so": {
+    "bytes": 10232,
+    "sha256": "309df18d11da85d902c76ba515cf1e5fced42f8a5e3b9c0222ef5771aa76766f"
+  },
+  "proprietary/system_ext/lib/libcomposerextn.qti.so": {
+    "bytes": 347864,
+    "sha256": "789c9021ba6ce41813380da89d9dcd1d423bec859e8a8aa23bc39deabf0b7e09"
+  },
+  "proprietary/system_ext/lib/libdolphin.so": {
+    "bytes": 240444,
+    "sha256": "27a6f2ce4d28af72c089ff4474d2e3e8b4deb18669a40ae7a0dd907acbad9c99"
+  },
+  "proprietary/system_ext/lib/liblayerext.qti.so": {
+    "bytes": 67852,
+    "sha256": "56007082629890770ca6ee139b2af5f5a509530c2eec79923d32d46d4189a823"
+  },
+  "proprietary/system_ext/lib/libpenguin.so": {
+    "bytes": 10808,
+    "sha256": "2c0b6ef0f60b553f07ecbcaab265dbfcf1867a73b4c5e9168ad1e28b07d336eb"
+  },
+  "proprietary/system_ext/lib/libpenguin_impl.so": {
+    "bytes": 92952,
+    "sha256": "f53c687019781d0182f33b9f9abb022ef1360e8414c3cb2ebaed60d1c90dd4c4"
+  },
+  "proprietary/system_ext/lib/libqspm-mem-utils.so": {
+    "bytes": 11160,
+    "sha256": "599de33152f9d00e24d610afaa84d9952c368a0e9aee36cfc93a866674858e0e"
+  },
+  "proprietary/system_ext/lib/libqti-MemHal-client-system.so": {
+    "bytes": 16144,
+    "sha256": "7a660e8ac947a2e7b6aa9839944cc7b3e3a628b4fc5da1f8ea5ebcdd24b1480d"
+  },
+  "proprietary/system_ext/lib/libqti-at.so": {
+    "bytes": 10532,
+    "sha256": "8fd0373e72afb919a9dbc1a0d946ad743624848cc37de32bae54893934beca3b"
+  },
+  "proprietary/system_ext/lib/libqti-iopd-client_system.so": {
+    "bytes": 12208,
+    "sha256": "acf27e5fdb030d6528c5efdb8a6a492b6726d3c3d8e0366a8ad68298ba1415f5"
+  },
+  "proprietary/system_ext/lib/libqti-perfd-client_system.so": {
+    "bytes": 71264,
+    "sha256": "f3372381853d45d9425c673767d251db753d835fa3d6dad50d2e681dd287f545"
+  },
+  "proprietary/system_ext/lib/libqti_performance.so": {
+    "bytes": 22968,
+    "sha256": "d3be26af1c1eb7cf0b807a5a054d8981e15ecdbc7bc7a88865a9f439b193595a"
+  },
+  "proprietary/system_ext/lib/libqti_workloadclassifiermodel.so": {
+    "bytes": 16100,
+    "sha256": "383378aed0ac26d9e11516bbdd29211ae70c54aa6506657ecdbad44c9b8ae79f"
+  },
+  "proprietary/system_ext/lib/libskewknob_system.so": {
+    "bytes": 11288,
+    "sha256": "8117ce09fb68a491b5d37b765936e7bc378328242143d36b084e650decff8207"
+  },
+  "proprietary/system_ext/lib/libsmomoconfig.qti.so": {
+    "bytes": 10888,
+    "sha256": "678c4d9fdd5a8eef796c5c9078b8bc9c4f48bce4ee009be7b65ff375c3321c40"
+  },
+  "proprietary/system_ext/lib/vendor.qti.hardware.iop@2.0.so": {
+    "bytes": 74208,
+    "sha256": "afc745100cf9350233d81479fa8fdffc600d9c37cfef013c7bfb1c59029ffd89"
+  },
+  "proprietary/system_ext/lib/vendor.qti.hardware.limits@1.0.so": {
+    "bytes": 69848,
+    "sha256": "eaca74572c13eb744c48e091315d71bffc3159a7f5061944afd0cc3aedc13315"
+  },
+  "proprietary/system_ext/lib/vendor.qti.hardware.limits@1.1.so": {
+    "bytes": 121412,
+    "sha256": "7c36278f3dc54eeb649bf6ce52d0e6107b375c985031a42d77086b86455f581e"
+  },
+  "proprietary/system_ext/lib/vendor.qti.qspmhal-V1-ndk.so": {
+    "bytes": 33488,
+    "sha256": "9225e4d14355f7f0dc7ac3da275ad9824d5923f31127474ea56bf18ea88f0522"
+  },
+  "proprietary/system_ext/lib/vendor.qti.qspmhal@1.0.so": {
+    "bytes": 74824,
+    "sha256": "03476e7558068c14acd1a528ad3cd1766be41cce16a81a9056fef6c6074174f4"
+  },
+  "proprietary/system_ext/lib64/libbeluga.so": {
+    "bytes": 51760,
+    "sha256": "1a6a5bccc3140257b16ac6797953fcc85e473bde149130f3d02315e06b9419cd"
+  },
+  "proprietary/system_ext/lib64/libcomposerextn.qti.so": {
+    "bytes": 515272,
+    "sha256": "409ba31f22e57e9332310269d4033d6055d78937db05dd5d9e651718f85ebf47"
+  },
+  "proprietary/system_ext/lib64/libdolphin.so": {
+    "bytes": 355880,
+    "sha256": "d2c9307a55e405df770870e1641cc5d6d119b754f04f411a236424eb877d81a5"
+  },
+  "proprietary/system_ext/lib64/liblayerext.qti.so": {
+    "bytes": 112928,
+    "sha256": "a279322c7ac4fcaeb595bda106921eeb5103afb03b15a88217c5810f1731a0c8"
+  },
+  "proprietary/system_ext/lib64/libpenguin.so": {
+    "bytes": 19056,
+    "sha256": "fdd862b59d7f851f9a124c9d20425ebc0710f66891f2f0432c392a8444eb5ca3"
+  },
+  "proprietary/system_ext/lib64/libpenguin_impl.so": {
+    "bytes": 137616,
+    "sha256": "a6f0128b554c75b6ba81355aa24f8f0b44acee46583866a11afa89f0ea38910b"
+  },
+  "proprietary/system_ext/lib64/libqspm-mem-utils.so": {
+    "bytes": 23304,
+    "sha256": "2c1999c373d950d60b38b75ea1c52dd5ba9e608390fd758d9d17e15478228ce6"
+  },
+  "proprietary/system_ext/lib64/libqti-MemHal-client-system.so": {
+    "bytes": 31840,
+    "sha256": "41181d8dbcaba6f3074f77840679ee103dd8f02cf367b22a9d04c19a5900dc92"
+  },
+  "proprietary/system_ext/lib64/libqti-at.so": {
+    "bytes": 15064,
+    "sha256": "9236880b85ba8f50950d864d555f0b1d483d6ca5ebc85ef054308549fce7df67"
+  },
+  "proprietary/system_ext/lib64/libqti-iopd-client_system.so": {
+    "bytes": 27672,
+    "sha256": "cabd9bc9e38ed1a74b2cd91ac17a3eecebe1f6caa9f0fb1bf2d4f3de66dedde0"
+  },
+  "proprietary/system_ext/lib64/libqti-perfd-client_system.so": {
+    "bytes": 136176,
+    "sha256": "8c51989df752a5b1524b8833cb380b6540f041d9fdf4187fdcdefceb94fc3cc7"
+  },
+  "proprietary/system_ext/lib64/libqti_performance.so": {
+    "bytes": 69912,
+    "sha256": "53c48b7f8fcfdecf55d2cc2ebcc87bfdd692d49b7235bd7c00f1e694ed54e6ea"
+  },
+  "proprietary/system_ext/lib64/libqti_workloadclassifiermodel.so": {
+    "bytes": 70720,
+    "sha256": "93806f908566512a77c9cd799325be97d72c1efc14be10589e9ce90d44ffe10b"
+  },
+  "proprietary/system_ext/lib64/libskewknob_system.so": {
+    "bytes": 68472,
+    "sha256": "aa87b65dd40d063a640b1f40d12598b7ab40c40733786ac78552eb9999cedf54"
+  },
+  "proprietary/system_ext/lib64/libsmomoconfig.qti.so": {
+    "bytes": 15200,
+    "sha256": "63e97b81b3ccfb6b3def2ba1c1965c8aba47323b110a07c401817a9eb8f289ca"
+  },
+  "proprietary/system_ext/lib64/vendor.qti.hardware.iop@2.0.so": {
+    "bytes": 107552,
+    "sha256": "28e341505aa64f4c6b9fcba08a18d95f72eb1f1e13528132ca44548bed71b1dc"
+  },
+  "proprietary/system_ext/lib64/vendor.qti.hardware.limits@1.0.so": {
+    "bytes": 103392,
+    "sha256": "819a5912eb487b294acb915f24dbc923d3e89dad07a136b0aedbabed36e856b3"
+  },
+  "proprietary/system_ext/lib64/vendor.qti.hardware.limits@1.1.so": {
+    "bytes": 174088,
+    "sha256": "b092f4524d9542285d25293f35324ec0d091229a8927be062a91073b3515f687"
+  },
+  "proprietary/system_ext/lib64/vendor.qti.qspmhal-V1-ndk.so": {
+    "bytes": 53040,
+    "sha256": "9ff3d682b6730621b8e4b0d866c41a1cf414fa10d4c455c5aaa03266d4d5b48d"
+  },
+  "proprietary/system_ext/lib64/vendor.qti.qspmhal@1.0.so": {
+    "bytes": 111936,
+    "sha256": "dcefb1945a3c5c76a0f46e891041a4359b5fb3c269ba3b3d9764959fba2ae618"
+  }
+}
